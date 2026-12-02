@@ -6,7 +6,7 @@
 - MSSV: 2A202604084
 - Lớp: L3B
 - Repo bài nộp: https://github.com/bomgoa1102/K5-L3L4-Track2-DAY18-NguyenTrungDung-2A202604084-Data-Pipelines
-- Commit được nộp:
+- Commit được nộp: 0acd42ff2a199ae9f98aaf9f682db7f86ac5324f
 - Python, hệ điều hành và phiên bản dependency thực tế:
     Python: 3.12.3
     Hệ điều hành: Ubuntu 24.04.5 LTS
